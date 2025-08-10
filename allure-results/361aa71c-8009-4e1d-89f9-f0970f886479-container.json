@@ -1,0 +1,1 @@
+{"uuid": "a44b810a-a9a9-4838-bcaf-d15576b1908f", "children": ["5230c0bd-5fb3-4e49-a949-81ff8ae411e1"], "befores": [{"name": "main_page", "status": "passed", "steps": [{"name": "Открываем главную страницу", "status": "passed", "start": 1754821963572, "stop": 1754821964103}], "start": 1754821963572, "stop": 1754821964103}], "start": 1754821963572, "stop": 1754821964138}
