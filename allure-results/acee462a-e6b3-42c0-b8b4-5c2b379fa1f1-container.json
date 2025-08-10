@@ -1,0 +1,1 @@
+{"uuid": "beb7b828-8d4d-4013-bf8d-f8319869f158", "children": ["0d0d95b0-a974-4223-a9ab-00a83a972b52"], "befores": [{"name": "login_page", "status": "passed", "steps": [{"name": "Открываем страницу входа пользователя", "status": "passed", "start": 1754821951164, "stop": 1754821951677}], "start": 1754821951164, "stop": 1754821951678}], "start": 1754821951164, "stop": 1754821951706}

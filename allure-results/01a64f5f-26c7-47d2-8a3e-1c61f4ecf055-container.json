@@ -1,0 +1,1 @@
+{"uuid": "ac678089-a765-4fc2-aadd-9bd7633aac56", "children": ["4843f1b4-666a-4688-a745-54f8e6e87f6d"], "befores": [{"name": "open_feed", "status": "passed", "steps": [{"name": "Открываем страницу заказов", "status": "passed", "start": 1754821923419, "stop": 1754821923939}], "start": 1754821923418, "stop": 1754821923939}], "start": 1754821923418, "stop": 1754821924559}
